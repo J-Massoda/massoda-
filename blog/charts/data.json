@@ -144,6 +144,160 @@
       "source_name": "Capterra: 2025 Tech Trends report and survey methodology",
       "source_url": "https://www.capterra.com/resources/tech-trends-successful-buyer-purchase-journey/",
       "reviewed": "2026-11-22"
+    },
+    {
+      "title": "Historical gaps from console launch to PC launch",
+      "labels": [
+        "GTA V",
+        "Red Dead Redemption 2"
+      ],
+      "values": [
+        574,
+        375
+      ],
+      "unit": "Elapsed calendar days",
+      "kind": "calculated_history",
+      "max": 650,
+      "period": "Actual launches: 2013–2015 and 2018–2019",
+      "method": "Date subtraction, excluding the starting date: 17 September 2013 to 14 April 2015 = 574 days; 26 October 2018 to 5 November 2019 = 375 days. Two historical cases, not a GTA VI PC forecast.",
+      "source_name": "Rockstar Games: original console and PC launch announcements",
+      "source_url": "https://www.rockstargames.com/newswire/article/25o2411812a31k/grand-theft-auto-v-is-now-available-for-pc",
+      "source_urls": [
+        "https://www.rockstargames.com/newswire/article/ak14o88385oo81/grand-theft-auto-v-is-coming-9172013.html",
+        "https://www.rockstargames.com/newswire/article/25o2411812a31k/grand-theft-auto-v-is-now-available-for-pc",
+        "https://www.rockstargames.com/newswire/article/75o941131a48o4/Red-Dead-Redemption-2-Is-Coming-October-26th-2018",
+        "https://www.rockstargames.com/newswire/article/75o941131a99k5/Red-Dead-Redemption-2-Now-Available-for-PC"
+      ],
+      "article": "https://massoda.me/blog/gta-6-pc-release-remote-play-game-design.html",
+      "reviewed": "2026-11-30"
+    },
+    {
+      "title": "Included monthly Xbox cloud gaming time",
+      "labels": [
+        "Essential",
+        "Premium",
+        "Ultimate"
+      ],
+      "values": [
+        5,
+        10,
+        15
+      ],
+      "unit": "Included cloud hours per month",
+      "kind": "reported_allowances",
+      "max": 18,
+      "period": "September 2026 announcement; effective November 2026",
+      "method": "Cloud-streaming allowances only. Does not cap every installed game or compare the full value of a plan. Additional-time options and availability depend on the current market offer.",
+      "source_name": "Xbox: Upcoming Changes to Xbox Cloud Gaming, 3 September 2026",
+      "source_url": "https://news.xbox.com/en-us/2026/09/03/xbox-cloud-gaming-changes/",
+      "article": "https://massoda.me/blog/xbox-game-pass-cloud-gaming-guide.html",
+      "reviewed": "2026-11-30"
+    },
+    {
+      "title": "NVIDIA reported quarterly revenue",
+      "labels": [
+        "Q3 FY2026",
+        "Q2 FY2027",
+        "Q3 FY2027"
+      ],
+      "values": [
+        57.0,
+        96.2,
+        115.8
+      ],
+      "unit": "Revenue (US$ billion)",
+      "kind": "reported_financials",
+      "max": 140,
+      "period": "Comparative figures in the 17 November 2026 release",
+      "method": "Rounded revenue figures for three reported quarters, presented chronologically. These are fiscal labels, not calendar-year totals. No stock price, return estimate, or 2030 projection is plotted.",
+      "source_name": "NVIDIA: Q3 fiscal 2027 financial results",
+      "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+      "article": "https://massoda.me/blog/nvidia-stock-price-prediction-2030.html",
+      "reviewed": "2026-11-30"
+    },
+    {
+      "title": "YouTube language coverage announced in February 2026",
+      "labels": [
+        "Automatic dubbing",
+        "With Expressive Speech"
+      ],
+      "values": [
+        27,
+        8
+      ],
+      "unit": "Languages in the announcement",
+      "kind": "reported_coverage",
+      "max": 32,
+      "period": "YouTube announcement: 4 February 2026",
+      "method": "The 8 Expressive Speech languages overlap the 27-language announcement; do not sum the bars. Historical capability counts, not an accuracy benchmark or a promise of current eligibility for every video or language pair.",
+      "source_name": "YouTube: Unlocking a global audience with auto dubbing",
+      "source_url": "https://blog.youtube/news-and-events/youtube-auto-dubbing-expressive-speech/",
+      "article": "https://massoda.me/blog/ai-dubbing-youtube-multilingual-video.html",
+      "reviewed": "2026-11-30"
+    },
+    {
+      "title": "EU phone/tablet support periods: different triggers",
+      "labels": [
+        "Critical spare parts",
+        "Operating-system upgrades"
+      ],
+      "values": [
+        7,
+        5
+      ],
+      "unit": "Minimum years under specified rules",
+      "kind": "regulatory_minima",
+      "max": 9,
+      "period": "Covered product ecodesign rules apply from 20 June 2025",
+      "method": "Parts: 7 years after the model’s EU sales end. OS upgrades: at least 5 years after the end of placement on the market of its last unit. Product scope and exceptions apply. Not observed lifetimes or warranty durations.",
+      "source_name": "European Commission: Smartphones and Tablets, ecodesign requirements",
+      "source_url": "https://energy-efficient-products.ec.europa.eu/product-list/smartphones-and-tablets_en",
+      "article": "https://massoda.me/blog/right-to-repair-repairability-guide.html",
+      "reviewed": "2026-11-30"
+    },
+    {
+      "title": "Ideal averaging model: remaining noise",
+      "labels": [
+        "1 frame",
+        "4 frames",
+        "16 frames"
+      ],
+      "values": [
+        100,
+        50,
+        25
+      ],
+      "unit": "Noise standard deviation (% of one frame)",
+      "kind": "mathematical_illustration",
+      "max": 120,
+      "period": "Calculated illustration, not camera measurements",
+      "method": "Values = 100 / sqrt(N). Assumes a fixed aligned signal, equal-variance independent noise and an unweighted mean. Real pipelines, scene motion, correlated noise and processing differ. The cited paper gives burst-capture context, not these benchmark results.",
+      "formula": "100 / sqrt(N)",
+      "source_name": "Google Research: Hasinoff et al., SIGGRAPH Asia 2016; burst-imaging context",
+      "source_url": "https://research.google/pubs/burst-photography-for-high-dynamic-range-and-low-light-imaging-on-mobile-cameras/",
+      "article": "https://massoda.me/blog/computational-photography-phone-camera.html",
+      "reviewed": "2026-11-30"
+    },
+    {
+      "title": "Fictional delivery: two different time scopes",
+      "labels": [
+        "Travel only",
+        "Preparation + travel"
+      ],
+      "values": [
+        25,
+        45
+      ],
+      "unit": "Minutes from the stated starting event",
+      "kind": "fictional_arithmetic",
+      "max": 55,
+      "period": "Hypothetical sequential example; not observed deliveries",
+      "method": "Preparation = 20 minutes; travel = 25 minutes; activities occur sequentially with immediate departure after preparation. Total from preparation start = 20 + 25 = 45 minutes. Not Google traffic measurements or prediction-accuracy data.",
+      "formula": "20 + 25 = 45",
+      "source_name": "Author’s explicitly fictional worked example; Google source explains routing context only",
+      "source_url": "https://blog.google/products-and-platforms/products/maps/google-maps-101-how-ai-helps-predict-traffic-and-determine-routes/",
+      "article": "https://massoda.me/blog/why-google-maps-eta-changes.html",
+      "reviewed": "2026-11-30"
     }
   ]
 }

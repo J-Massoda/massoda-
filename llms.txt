@@ -59,3 +59,14 @@ The engineering portfolio includes backend services, WordPress and WooCommerce p
 - [ChangeMap](https://massoda.me/business-systems-lab/changemap.html): Map an approved decision across affected channels, assign owners and record version-specific verification. [Demo](https://j-massoda.github.io/changemap/) · [Source](https://github.com/J-Massoda/changemap).
 - [SourceCheck](https://massoda.me/business-systems-lab/sourcecheck.html): Compare two CSV snapshots and review discrepancies without modifying source records. [Demo](https://j-massoda.github.io/sourcecheck/) · [Source](https://github.com/J-Massoda/sourcecheck).
 - [WorkflowFit](https://massoda.me/business-systems-lab/workflowfit.html): Compare fictional baseline and pilot case timelines and define a fair process test. [Demo](https://j-massoda.github.io/workflowfit/) · [Source](https://github.com/J-Massoda/workflowfit).
+
+
+## New technology guides — 30 November 2026
+
+- [GTA 6: Game Design, Technology and the GTA 6 PC Guide](https://massoda.me/blog/gta-6-pc-release-remote-play-game-design.html): Explore GTA 6 game design, PC release status, official Xbox and PS5 Remote Play guides, and what earlier Rockstar PC launches can really tell us.
+- [Xbox Game Pass: Plans, Cloud Gaming Hours and What You Get](https://massoda.me/blog/xbox-game-pass-cloud-gaming-guide.html): Understand Xbox Game Pass plans, included cloud gaming hours, catalogue changes, game ownership, and a practical way to compare subscription value.
+- [NVIDIA Stock Price Prediction 2030: Facts, Models and Assumptions](https://massoda.me/blog/nvidia-stock-price-prediction-2030.html): Learn how to assess NVIDIA stock price predictions for 2030 through reported revenue, earnings, share counts, valuation assumptions, and scenario analysis.
+- [AI Dubbing on YouTube: A Practical Multilingual Video Guide](https://massoda.me/blog/ai-dubbing-youtube-multilingual-video.html): Plan YouTube AI dubbing with a practical guide to language support, translation review, uploaded audio tracks, captions, and multilingual product videos.
+- [Right to Repair and Repairability: A Practical Technology Guide](https://massoda.me/blog/right-to-repair-repairability-guide.html): Understand EU right-to-repair scope, smartphone support requirements, repair quotes, parts, software dependencies, and practical maintenance decisions.
+- [Computational Photography: How Your Phone Builds an Image](https://massoda.me/blog/computational-photography-phone-camera.html): Explore computational photography, HDR, burst capture, noise reduction, RAW and ProRAW, with a transparent mathematical graph and a practical photo workflow.
+- [Why Google Maps ETA Changes: Traffic, Routes and Arrival Times](https://massoda.me/blog/why-google-maps-eta-changes.html): Learn why estimated arrival times change, how Google describes traffic prediction, and how to design clearer delivery and booking estimates with honest data.
