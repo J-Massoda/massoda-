@@ -34,6 +34,8 @@ The engineering portfolio includes backend services, WordPress and WooCommerce p
 
 ## Blog
 
+- [When AI Can Take Actions, Who Sets the Limits?](https://massoda.me/blog/when-ai-can-take-actions-who-sets-the-limits.html): A detailed guide to AI action permissions, exact-action approvals, bounded self-healing, evaluation and connected deployment. Includes Aegis Lab's synthetic pilot, existing tools and engineering services.
+
 - [Blog](https://massoda.me/blog/index.html): Industry analysis and technical writing on AI infrastructure, cloud computing, AWS, and DevOps trends.
 - [The AI Race Is Becoming a Race for Electricity](https://massoda.me/blog/the-ai-race-for-electricity.html): A Massoda Technology Insights article on data center power demand, local grid planning and AI product decisions.
 

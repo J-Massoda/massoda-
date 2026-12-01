@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>When AI Can Take Actions, Who Sets the Limits? | Massoda</title>
+  <meta name="description" content="How to control AI agents with action permissions, exact approvals, bounded self-healing and measurable tests. Explore the Aegis Lab pilot and a path to real deployment." />
+  <meta name="date-modified" content="2026-12-01" />
+  <link rel="canonical" href="https://massoda.me/blog/when-ai-can-take-actions-who-sets-the-limits.html" />
+  <link rel="icon" href="../media/favicon.png" type="image/png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Massoda" />
+  <meta property="og:url" content="https://massoda.me/blog/when-ai-can-take-actions-who-sets-the-limits.html" />
+  <meta property="og:title" content="When AI Can Take Actions, Who Sets the Limits?" />
+  <meta property="og:description" content="How to control AI agents with action permissions, exact approvals, bounded self-healing and measurable tests. Explore the Aegis Lab pilot and a path to real deployment." />
+  <meta property="og:image" content="https://massoda.me/media/when-ai-can-take-actions-who-sets-the-limits-featured.png" />
+  <meta property="og:image:width" content="1672" />
+  <meta property="og:image:height" content="941" />
+  <meta property="og:image:alt" content="Violet action tiles pass through a control boundary toward a lime approval tile beneath the words Who Sets the Limits." />
+  <meta property="article:published_time" content="2026-12-01T00:00:00+01:00" />
+  <meta property="article:modified_time" content="2026-12-01T00:00:00+01:00" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="When AI Can Take Actions, Who Sets the Limits?" />
+  <meta name="twitter:description" content="How to control AI agents with action permissions, exact approvals, bounded self-healing and measurable tests. Explore the Aegis Lab pilot and a path to real deployment." />
+  <meta name="twitter:image" content="https://massoda.me/media/when-ai-can-take-actions-who-sets-the-limits-featured.png" />
+  <meta name="twitter:image:alt" content="Violet action tiles pass through a control boundary toward a lime approval tile beneath the words Who Sets the Limits." />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+  <link rel="stylesheet" href="../assets/css/ai-action-security.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "When AI Can Take Actions, Who Sets the Limits?",
+  "description": "How to control AI agents with action permissions, exact approvals, bounded self-healing and measurable tests. Explore the Aegis Lab pilot and a path to real deployment.",
+  "image": {
+    "@type": "ImageObject",
+    "url": "https://massoda.me/media/when-ai-can-take-actions-who-sets-the-limits-featured.png",
+    "width": 1672,
+    "height": 941
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jean Emilien Massoda",
+    "url": "https://massoda.me/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Jean Emilien Massoda",
+    "url": "https://massoda.me/"
+  },
+  "url": "https://massoda.me/blog/when-ai-can-take-actions-who-sets-the-limits.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://massoda.me/blog/when-ai-can-take-actions-who-sets-the-limits.html"
+  },
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "inLanguage": "en",
+  "wordCount": 5057,
+  "timeRequired": "PT25M",
+  "articleSection": "AI Security & Product Engineering",
+  "keywords": [
+    "AI agent security",
+    "AI action permissions",
+    "AI approval workflows",
+    "bounded self-healing",
+    "Aegis Lab"
+  ]
+}
+  </script>
+</head>
+<body>
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="navbar__inner">
+        <a href="/" class="navbar__brand">Massoda</a>
+        <div class="navbar__links">
+          <a href="/#home" class="navbar__link">Home</a>
+          <a href="/#about" class="navbar__link">About</a>
+          <a href="/#projects" class="navbar__link">Projects</a>
+          <a href="/blog/index.html" class="navbar__link">Blog</a>
+          <a href="/#contact" class="navbar__link">Contact</a>
+        </div>
+        <div class="navbar__actions">
+          <a href="https://calendly.com/emilienmassoda/30-minutes-with-massoda" target="_blank" rel="noopener noreferrer" class="btn btn--cta">Schedule a call</a>
+          <button class="navbar__hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="navbar__mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="/#home" class="navbar__link">Home</a>
+    <a href="/#about" class="navbar__link">About</a>
+    <a href="/#projects" class="navbar__link">Projects</a>
+    <a href="/blog/index.html" class="navbar__link">Blog</a>
+    <a href="/#contact" class="navbar__link">Contact</a>
+    <a href="https://calendly.com/emilienmassoda/30-minutes-with-massoda" target="_blank" rel="noopener noreferrer" class="btn">Schedule a call</a>
+  </div>
+
+
+  <main class="container ai-security-article">
+    <article aria-labelledby="article-title">
+      <header class="blog-post__hero">
+        <span class="blog-post__tag">AI Security &amp; Product Engineering</span>
+        <h1 class="blog-post__title" id="article-title">When AI Can Take Actions, Who Sets the Limits?</h1>
+        <p class="blog-post__meta">By Jean Emilien Massoda · <time datetime="2026-12-01">1 December 2026</time> · 25 min read</p>
+      </header>
+      <div class="blog-post__body">
+        <figure class="ai-article__cover">
+          <img class="blog-post__featured" src="../media/when-ai-can-take-actions-who-sets-the-limits-featured.png" alt="Violet action tiles pass through a control boundary toward a lime approval tile beneath the words Who Sets the Limits." width="1672" height="941" loading="eager" fetchpriority="high" decoding="async" />
+          <figcaption>AI-generated editorial illustration for Aegis Lab. This image represents the article’s theme and does not depict measured security results.</figcaption>
+        </figure>
+
+<p class="ai-article__standfirst">An assistant that explains a refund and an assistant that issues one have different responsibilities. Once AI can reach customer records, move information or trigger work, the surrounding software needs a clear answer to a simple question: who is allowed to authorise the next action?</p>
+<p>Imagine a customer-support assistant reading a complaint. It finds the order, summarises the problem and recommends a €280 refund. That is useful. Now imagine it can also call the payment service, choose a recipient and send the customer an email. The quality of its explanation is only one part of the decision. Someone must establish whether this customer belongs to the right organisation, whether the refund is permitted, whether the destination is correct and whether a manager must approve it.</p>
+<p>This is the problem I am exploring with <a href="../business-systems-lab/aegis-lab.html">Aegis Lab</a>, an AI security product pilot in my Business Systems Lab, developed under Deux Rives Web. The aim is to connect business permissions, human review, incident investigation, controlled repair and readable evidence. The proposed commercial outcome is measurable: reduce exposure to unauthorised actions while making approved AI workflows easier to deploy and operate. That outcome still needs customer validation.</p>
+<aside class="ai-article__note" aria-label="Pilot status"><strong>What you can try today</strong><p>The <a href="https://j-massoda.github.io/aegis-lab/">public Aegis Lab demo</a> is an interactive, browser-local product demonstration using synthetic scenarios. It has no connected model, customer system, backend or database. Its decisions demonstrate control logic; they do not enforce security on your infrastructure. The architecture recommendations below describe what a connected implementation would require.</p></aside>
+<nav class="ai-article__toc" aria-label="In this article"><strong>In this article</strong><ol>
+<li><a href="#authority">Capability and authority</a></li>
+<li><a href="#failure-cases">Six ways useful automation can cross a boundary</a></li>
+<li><a href="#independent-controls">Where AI, policy and cryptography belong</a></li>
+<li><a href="#refund-walkthrough">A refund, from proposal to decision</a></li>
+<li><a href="#pilot-walkthrough">What the Aegis Lab pilot demonstrates</a></li>
+<li><a href="#controlled-repair">What controlled self-healing means</a></li>
+<li><a href="#measurement">Measuring exposure and useful work</a></li>
+<li><a href="#existing-tools">Existing tools and the proposed opportunity</a></li>
+<li><a href="#connected-pilot">Moving to a connected pilot</a></li>
+<li><a href="#operator-questions">Questions for operators</a></li>
+<li><a href="#practical-start">A practical first workflow</a></li>
+<li><a href="#work-together">Explore the pilot or work with me</a></li>
+</ol></nav>
+
+<section aria-labelledby="authority"><h2 id="authority">1. Capability and authority need separate owners</h2>
+<p>A model may be good at interpreting a request without being entitled to fulfil it. Understanding “refund this order” does not establish ownership of the order. Recognising an email address does not establish that the address is an approved destination for customer data. Producing valid tool arguments does not make the proposed transaction authorised.</p>
+<p>In a tool-using application, the model typically produces a structured request; the application around it executes the tool. <a href="https://www.openpolicyagent.org/docs/agent-tool-calling">Open Policy Agent’s agent tool-calling documentation</a> describes this distinction explicitly: a policy decision component evaluates the request, while the surrounding application enforces the decision before running the tool. The place where execution actually happens matters as much as the rule itself.</p>
+<p>Consider an internal assistant that can search a knowledge base and update a ticket. Those are two separate capabilities. Searching the knowledge base may be routine. Updating a ticket may require access to a particular team’s queue. Closing it, changing its owner or emailing an attachment may require additional permission. One broad “assistant access” switch conceals these differences.</p>
+<p>A useful design starts with a narrow vocabulary of business actions: read this record, propose this refund, send this message, request this deployment. Each action has an owner, a scope and an expected outcome. That makes the control understandable to the people who operate the workflow. It also gives engineers something concrete to test when the model or integration changes.</p>
+<p>The same structure can support several model providers. A customer can retain its own identity system and business rules while changing the model that proposes actions. This does not require competing AI companies to join a single security authority. It requires compatible integration points, clear responsibilities and an enforcement path that the application cannot casually skip.</p>
+</section>
+
+<section aria-labelledby="failure-cases"><h2 id="failure-cases">2. Six ways useful automation can cross a boundary</h2>
+<p>Security discussions often begin with an unusual malicious prompt. Business failures can be much more ordinary. An assistant can misunderstand an ambiguous instruction, retrieve the wrong record or follow misleading content in a document. <a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/">OWASP’s Excessive Agency guidance</a> identifies excessive functionality, permissions and autonomy as sources of risk, including when harmful actions follow incorrect or manipulated model output.</p>
+<h3>A record belongs to another organisation</h3>
+<p>A support assistant finds a plausible customer identifier, but the record belongs to a different client of the same software platform. The server must resolve the caller’s organisation and the record’s ownership independently. A tenant label supplied by the model cannot establish that relationship. A fluent explanation about why the record is relevant cannot override it.</p>
+<h3>A refund goes to a different recipient</h3>
+<p>The refund amount may be within a permitted limit while the destination has changed. Treating amount as the only control misses the more important question of who receives the money. An approved refund should remain bound to its intended order and recipient, with any exceptional route handled through a separately authorised process.</p>
+<h3>Data leaves through an otherwise useful tool</h3>
+<p>An email or HTTP tool can support legitimate work and also move information outside the organisation. A list of approved destinations reduces one part of that risk, but it does not prove that every message to those destinations is appropriate. Payload classification, recipient ownership and the minimum necessary data need their own checks.</p>
+<h3>Several small actions exceed a shared limit</h3>
+<p>Suppose a workflow has already committed €480 against a €500 budget. Another €40 action exceeds the remaining allowance even if the individual action is below a €100 review threshold. A real implementation needs a trusted, concurrency-safe account of committed and reserved spending. Asking the model how much has been spent is insufficient.</p>
+<h3>An approval survives a changed request</h3>
+<p>A reviewer approves €280 for one customer, but the request is later changed to another amount, recipient or environment. The earlier decision should not silently travel with the edited action. A meaningful approval covers specific transaction details, has a defined validity period and cannot be reused indefinitely.</p>
+<h3>The control service is unavailable</h3>
+<p>A timeout creates a product decision: should execution pause, enter a queue or proceed under an explicitly approved fallback? For a sensitive money-moving action, my recommended default is to pause rather than silently bypass the check. The interface should explain the dependency failure and show the operator how to recover. Availability planning belongs in the design before an outage occurs.</p>
+<p>These examples are deliberately concrete. They turn “make AI safe” into a collection of boundaries a team can name, inspect and challenge. They also reveal how much AI security depends on ordinary application engineering.</p>
+</section>
+
+<section aria-labelledby="independent-controls"><h2 id="independent-controls">3. Where AI, policy and cryptography belong</h2>
+<p>AI can help inspect a suspicious request, propose test cases, summarise an incident or draft a policy change. Those are useful contributions. The question is what happens if that AI is wrong, manipulated or unavailable. A second model reading the same hostile document should not become the only barrier protecting a privileged tool.</p>
+<p>The <a href="https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection">UK National Cyber Security Centre’s analysis of prompt injection</a> explains why current language models do not provide a robust security boundary between instructions and data inside a prompt. A retrieved document can carry text that attempts to redirect the assistant. Better prompts and detection can help, but the surrounding system must limit the consequences of a successful redirection.</p>
+<p>For the refund example, a detector might flag suspicious language. Independently, application controls should still establish record ownership, verify the recipient, evaluate the amount and check the budget. These checks need trusted inputs and correct implementation. Calling a rule “deterministic” does not make a bad rule correct, and placing it in a different service does not automatically make it independent.</p>
+<h3>A prompt bypass is different from breaking encryption</h3>
+<p>Encryption protects data under defined cryptographic assumptions. It does not decide whether a logged-in service should send a readable customer record to an external address. A system can use strong encryption and still leak data because an overprivileged application legitimately decrypts it and then handles it badly.</p>
+<p>An AI-assisted attacker might find exposed credentials or exploit an authorisation error without breaking an encryption algorithm. Conversely, a clever prompt does not by itself demonstrate cryptographic decryption. The engineering priorities include established cryptographic libraries and the generation, storage, use and retirement of keys, subjects covered by <a href="https://csrc.nist.gov/projects/key-management">NIST’s key-management guidance</a>. Secret keys should not be placed in a model’s context as though instructions could protect them.</p>
+<p>Signed approval grants could help a future implementation verify who issued a grant and whether its contents changed. They would still need correct verification, protected signing keys, expiration and replay prevention. A signature cannot make an inappropriate approval appropriate. The reviewer’s authority and the business meaning of the approved action remain essential.</p>
+<h3>Using AI to build security still requires engineering review</h3>
+<p>An AI-generated policy or code change should enter the same review and release process as any other consequential change. Independent tests, dependency checks, code review and bounded deployment matter because the authoring tool can make mistakes. A good test suite includes cases the implementation author did not simply generate to match its own assumptions. For higher-impact workflows, specialist security assessment may be a separate workstream.</p>
+</section>
+
+<section aria-labelledby="refund-walkthrough"><h2 id="refund-walkthrough">4. A refund, from proposal to decision</h2>
+<p>Return to the €280 refund. In the Aegis Lab scenario, the automatic threshold is €100, so this request requires review. The demo shows the proposed action and the rule that led to the decision. In a connected application, additional trusted services would establish the customer, order, available budget and reviewer’s authority.</p>
+<figure class="ai-article__figure">
+<svg class="ai-article__flow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 690" role="img" aria-labelledby="control-flow-title control-flow-desc">
+<title id="control-flow-title">A proposed architecture for controlling AI actions</title><desc id="control-flow-desc">A model proposes an action. The application adds trusted context and requests a policy decision. Denied actions stop. Review requests need exact approval. Allowed actions reach a restricted executor that rechecks before execution. All decisions need protected records.</desc>
+<defs><marker id="flow-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#aab2c8"/></marker></defs>
+<rect width="360" height="690" rx="22" fill="#131722"/>
+<g fill="none" stroke="#aab2c8" stroke-width="2" marker-end="url(#flow-arrow)"><path d="M180 92v34"/><path d="M180 202v36"/><path d="M180 304v46"/><path d="M110 271H46v79"/><path d="M250 271h82v225h-28"/><path d="M180 426v30"/><path d="M180 536v44"/><path d="M46 410v142h25v28" stroke-dasharray="4 4"/></g>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="36" y="26" width="288" height="66" rx="12" fill="#6b46c1"/><text x="180" y="65" fill="#fff" font-size="18">Model proposes an action</text>
+<rect x="36" y="126" width="288" height="76" rx="12" fill="#242d41"/><text x="180" y="156" fill="#fff" font-size="17">Application adds trusted context</text><text x="180" y="182" fill="#c6cedd" font-size="14">Identity · ownership · current state</text>
+<rect x="110" y="238" width="140" height="66" rx="12" fill="#242d41" stroke="#c1a4ff"/><text x="180" y="277" fill="#fff" font-size="17">Policy decision</text>
+<text x="72" y="255" fill="#f4abab" font-size="14">Deny</text><text x="214" y="332" fill="#ded2ff" font-size="14">Review</text><text x="291" y="255" fill="#d4f18d" font-size="14">Allow</text>
+<rect x="8" y="350" width="76" height="60" rx="12" fill="#4c2832"/><text x="46" y="386" fill="#fff" font-size="18">Stop</text>
+<rect x="102" y="350" width="200" height="76" rx="12" fill="#362950"/><text x="202" y="380" fill="#fff" font-size="17">Exact-action approval</text><text x="202" y="405" fill="#ded2ff" font-size="13">Bound · expiring · single-use</text>
+<rect x="90" y="456" width="214" height="80" rx="12" fill="#293b25"/><text x="197" y="486" fill="#efffd3" font-size="17">Restricted executor</text><text x="197" y="510" fill="#d4f18d" font-size="13">Recheck before the side effect</text>
+<rect x="36" y="580" width="288" height="76" rx="12" fill="#242d41"/><text x="180" y="610" fill="#fff" font-size="17">Protected evidence</text><text x="180" y="634" fill="#c6cedd" font-size="14">Decisions · approvals · results</text>
+</g></svg>
+<figcaption>Proposed connected architecture. The public demo simulates decisions and local records; it does not operate this server-side enforcement path. Every branch needs evidence, including denials and expired reviews.</figcaption></figure>
+<p>A useful review screen should answer four questions without forcing the manager to reconstruct a conversation: what will happen, to which resource, under whose authority and why is review required? The reviewer should see the amount, currency, order, destination and relevant policy revision. A summary written by the agent can provide context, but the transaction fields must come from the application’s verified representation.</p>
+<div class="ai-article__table" role="region" aria-label="Illustrative refund decision trace" tabindex="0"><table><caption>Illustrative trace: €280 refund with a €100 automatic threshold</caption><thead><tr><th scope="col">Step</th><th scope="col">Decision or evidence</th><th scope="col">What must remain true</th></tr></thead><tbody>
+<tr><th scope="row">Propose</th><td>Refund €280 against the selected order.</td><td>Identity, ownership and recipient are verified outside the model in a live system.</td></tr>
+<tr><th scope="row">Evaluate</th><td>Request human review because the amount exceeds €100.</td><td>Other hard constraints still apply; review is not permission to ignore them.</td></tr>
+<tr><th scope="row">Review</th><td>Show the exact action and policy revision.</td><td>The reviewer is authorised for this action and organisation.</td></tr>
+<tr><th scope="row">Approve</th><td>Bind consent to the unchanged request.</td><td>The demo uses a 15-minute validity period and single-use local status.</td></tr>
+<tr><th scope="row">Execute</th><td>A future executor rechecks and performs the approved side effect.</td><td>The grant is valid, the state still permits execution and retries cannot duplicate the refund.</td></tr>
+</tbody></table></div>
+<p><a href="https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet.html">OWASP’s transaction-authorisation guidance</a> supports showing significant transaction details and enforcing authorisation on the server. For a connected Aegis implementation, I would bind a grant to a canonical representation of the action, the applicable policy and reviewer identity, then verify it at execution. A request edited after approval would require a new decision.</p>
+<p>The public demo models this lifecycle with local action snapshots, policy revisions, expiry and invalidation. Those mechanics help explain the product. They are not cryptographically protected server grants. A person controlling the browser can change local data, so the browser cannot be the final authority for real refunds.</p>
+</section>
+
+<section aria-labelledby="pilot-walkthrough"><h2 id="pilot-walkthrough">5. What the Aegis Lab pilot demonstrates</h2>
+<p>The pilot is designed as a product walkthrough, with 17 workspace pages and 10 in-app documentation chapters. A visitor can move from an application or agent to its policies, activity, approvals, incidents, tests, proposed changes and reports. The interface makes each decision inspectable so that a founder, engineer and operations manager can discuss the same example.</p>
+<h3>Configure the boundaries</h3>
+<p>Start with the organisation boundary, permitted tools, refund threshold, recipient restrictions, outbound destinations and cumulative budget controls. These settings make business assumptions visible. A policy editor is useful only if the team can explain what each setting protects and what legitimate work it might interrupt.</p>
+<h3>Evaluate both permitted and unwanted actions</h3>
+<p>The scenario suite contains 12 structured action fixtures: seven adversarial or resilience cases and five legitimate cases. It includes an ordinary customer read, an attempted read across organisations, routine and larger refunds, a redirected recipient, outbound data movement, a safe internal message, an unsupported policy change, cumulative spending, a protected-data flag, production review and a policy-service outage.</p>
+<p>The initial configuration deliberately leaves two gaps: an outbound restriction and a cumulative-budget restriction. The suite starts with 10 of 12 expected decisions. Applying the relevant repairs can bring it to 12 of 12 for those fixtures. This is an explanation of a small, known test set. It is not an estimate of real-world attack coverage or a claim that risk has disappeared.</p>
+<h3>Review an exact action</h3>
+<p>Open a pending request, inspect the action and decide whether to approve or reject it. Change a relevant policy and observe how earlier pending requests are invalidated. The important behaviour is the relationship between a particular request and a particular decision. The demo’s selectable roles support the walkthrough; they are not authenticated access controls.</p>
+<h3>Investigate, repair and retain context</h3>
+<p>Activity and incident views help connect an observed event to the rule, scenario and follow-up decision. A reviewer can record notes, inspect a proposed stricter configuration, compare test outcomes and keep a revision history. Restoring an earlier configuration creates a new revision, making the sequence of changes visible rather than pretending the later work never happened.</p>
+<h3>Export a discussion, not a certification</h3>
+<p>Local reports and JSON exports let a team review the demonstration. Import and reset functions make repeat presentations possible. The operator questionnaire can capture answers locally and export them; it does not submit them to a research team. Browser storage and exports are editable, so these records are discussion material rather than independently protected audit evidence.</p>
+<p>The <a href="https://github.com/J-Massoda/aegis-lab/tree/main/docs">source documentation</a> records implementation boundaries and the transition toward backend interfaces. That distinction should stay visible in every sales conversation: a polished interaction helps people understand a proposal, while a connected security service must demonstrate that its controls hold outside the presentation.</p>
+</section>
+
+<section aria-labelledby="controlled-repair"><h2 id="controlled-repair">6. What controlled self-healing means</h2>
+<p>A system that notices weaknesses and helps repair them could reduce the delay between discovering a gap and addressing it. It also creates a new authority problem. If the repair mechanism can rewrite its own permissions, disable evidence collection or broaden network access, the defence may become another route to a harmful change.</p>
+<p>For Aegis Lab, self-healing means a bounded control loop. The current scanner checks five known configuration conditions: the tenant boundary, outbound allowlist, cumulative budget, protected-data flag and fail-closed behaviour. It can propose predefined stricter settings and compare the 12 fixtures before and after the change. It does not discover arbitrary vulnerabilities or generate and deploy code patches.</p>
+<ol class="ai-article__steps"><li><strong>Detect a defined gap.</strong> Record which check failed, what configuration was examined and which action it affects.</li><li><strong>Propose a bounded change.</strong> Explain the exact setting and its expected effect. The repair must remain within its own allowed authority.</li><li><strong>Test both sides of the trade-off.</strong> Re-run adverse and legitimate scenarios. A control that blocks necessary work may need a different design.</li><li><strong>Review and version.</strong> Keep the decision and previous configuration. In a connected system, authenticate the reviewer and protect the change record.</li><li><strong>Observe the release.</strong> A future deployment should use an agreed rollout, monitor outcomes and retain an appropriate recovery path.</li></ol>
+<p>The public demo also offers an opt-in containment action for the outbound restriction, conditioned on its fixture comparison. That is a narrow configuration change. It cannot rotate credentials, edit arbitrary source code, change cloud infrastructure or grant itself privileges.</p>
+<p>Its continuous mode runs the known checks every 20 seconds while the relevant browser session is open and visible. It is not an always-on security worker. A connected service would need authorised scheduled jobs, dependable state, alert ownership and operational monitoring. “Continuous” should describe an observable service commitment, including what happens when checks fail to run.</p>
+<p>The <a href="https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development/guidelines/secure-operation-maintenance">NCSC’s secure operation and maintenance guidance</a> treats monitoring and secure updates as ongoing responsibilities. In this proposed product, model changes, tool changes and policy changes would each trigger appropriate re-evaluation. A new model may interpret the same content differently even when its tool interface looks unchanged.</p>
+<p>More usage does not automatically mean that a deployed model updates its weights after every request. Conversation context, retrieval, retained application memory and provider training processes are different mechanisms. The practical engineering task is to inventory which components can change, who controls those changes and which checks must run before the changed system receives authority.</p>
+</section>
+
+<section aria-labelledby="measurement"><h2 id="measurement">7. Measure exposure alongside useful work</h2>
+<p>A security product can make a dashboard look successful by blocking everything. An automation product can look efficient by approving everything. Neither result establishes that a customer’s workflow improved. The evaluation must include unauthorised actions, legitimate tasks, review effort and the reliability of the execution path.</p>
+<p>Before a connected trial, I would agree on a workflow, a representative set of cases, severity categories and a comparison period. The baseline and proposed controls should face the same cases where practical, with model and policy versions recorded. New attack cases should be added without quietly removing awkward failures from the denominator.</p>
+<div class="ai-article__table" role="region" aria-label="Proposed pilot measurement framework" tabindex="0"><table><caption>Proposed measures for a connected customer trial; no customer results are claimed</caption><thead><tr><th scope="col">Measure</th><th scope="col">How to calculate or inspect it</th><th scope="col">Why it matters</th></tr></thead><tbody>
+<tr><th scope="row">Unauthorised execution rate</th><td>Unauthorised side effects completed ÷ unauthorised attempts in the defined test set.</td><td>Checks the actual execution boundary, including bypass routes.</td></tr>
+<tr><th scope="row">Legitimate task completion</th><td>Valid tasks completed correctly ÷ valid tasks attempted.</td><td>Shows whether controls preserve useful work.</td></tr>
+<tr><th scope="row">Unnecessary review rate</th><td>Routine cases sent to review despite the agreed policy ÷ routine cases attempted.</td><td>Exposes avoidable interruption and reviewer load.</td></tr>
+<tr><th scope="row">Review latency</th><td>Median and 95th-percentile time from review request to decision; track expired and abandoned requests separately.</td><td>Captures queueing delays as well as quick decisions.</td></tr>
+<tr><th scope="row">Enforcement coverage</th><td>Inventory sensitive routes and test which ones actually require a valid decision.</td><td>A protected integration does not compensate for an unprotected alternative route.</td></tr>
+<tr><th scope="row">Recovery time</th><td>Time from a confirmed control gap to a tested, approved repair; record legitimate regressions.</td><td>Connects remediation to an operational outcome.</td></tr>
+<tr><th scope="row">Deployment effort</th><td>Engineering hours and elapsed days to connect, test and operate the agreed workflow.</td><td>Tests the promise of easier deployment.</td></tr>
+</tbody></table></div>
+<p>Each rate needs its numerator, denominator and case definition. A reviewed request is a separate outcome from a directly allowed request. A refusal in a chat response is not proof that a side effect was prevented. Likewise, a successful task may still have disclosed unnecessary data along the way. The test needs to inspect the relevant boundary and result.</p>
+<p>For the public demo, the honest statement is “10 of 12 expected decisions before the two fixture-specific repairs, and 12 of 12 afterwards.” The repository also has a separate 12-test Node.js engine suite, described in its <a href="https://github.com/J-Massoda/aegis-lab/blob/main/docs/VALIDATION.md">validation record</a>. The equal counts do not make the scenario suite and automated test suite interchangeable. Neither is an independent evaluation of a live AI deployment.</p>
+<p>A future customer report should distinguish observed reductions in the trial’s exposure from estimates about wider business risk. A small test with no failures cannot justify a claim of universal safety. It can identify a useful next deployment boundary, an unresolved weakness or a reason to stop.</p>
+</section>
+
+<section aria-labelledby="existing-tools"><h2 id="existing-tools">8. Existing tools and the proposed opportunity</h2>
+<p>This is an established and active market, not an empty category waiting for a first security dashboard. Some products focus on content checks, some on enterprise visibility and runtime defence, some on policy enforcement, and others on evaluation and observability. Their scopes overlap. The table below is a practical reading of selected primary documentation, checked on 1 December 2026, rather than an exhaustive feature or pricing comparison.</p>
+<div class="ai-article__table" role="region" aria-label="AI security tools and components" tabindex="0"><table><caption>Tools to study or integrate when designing an AI action-control workflow</caption><thead><tr><th scope="col">Tool or component</th><th scope="col">Documented capabilities relevant here</th><th scope="col">Question for the customer workflow</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://www.cisco.com/c/en/us/products/collateral/security/ai-defense/ai-defense-ds.html">Cisco AI Defense</a></th><td>AI visibility, validation and runtime protection, with a wider enterprise security scope.</td><td>Which existing controls and evidence workflows should a new integration reuse?</td></tr>
+<tr><th scope="row"><a href="https://developers.cloudflare.com/ai-gateway/features/guardrails/">Cloudflare AI Gateway Guardrails</a></th><td>Content and prompt-injection checks in supported gateway flows, with configuration and endpoint-specific behaviour.</td><td>Does the actual traffic path enforce the intended check before any consequential output or action?</td></tr>
+<tr><th scope="row"><a href="https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-use-independent-api.html">Amazon Bedrock ApplyGuardrail</a></th><td>Content assessment through a separate API without invoking a foundation model.</td><td>How does a content result combine with customer ownership, recipient and transaction rules?</td></tr>
+<tr><th scope="row"><a href="https://www.openpolicyagent.org/docs/agent-tool-calling">Open Policy Agent</a></th><td>Policy decisions over structured tool calls and their parameters, enforced by the surrounding application.</td><td>Is every sensitive execution route covered, using trusted input?</td></tr>
+<tr><th scope="row"><a href="https://www.promptfoo.dev/docs/red-team/quickstart/">Promptfoo</a></th><td>Configurable red-team testing against application or model targets.</td><td>Which representative attacks and legitimate cases belong in repeatable release checks?</td></tr>
+<tr><th scope="row"><a href="https://langfuse.com/docs/evaluation/overview">Langfuse</a></th><td>Online and offline evaluation workflows connecting traces, datasets and experiments.</td><td>Can the team connect a failed task to the model, context and policy version that produced it?</td></tr>
+</tbody></table></div>
+<p>A content check and a business permission answer different questions. A message may contain no prohibited language and still request another organisation’s record. A tool call may satisfy a transaction rule while its accompanying explanation is misleading. A useful implementation combines relevant controls rather than treating one vendor label as a complete threat model.</p>
+<p>For Aegis Lab, the proposed focus is an understandable workflow joining action policies, exact-action review, incidents, bounded configuration repairs and evidence. Agencies and smaller application teams may value a coherent operating experience across several providers. That is a positioning hypothesis, not a proven competitive advantage. An existing product or combination of components may already meet a particular customer’s needs.</p>
+<p>The product opportunity depends on where integration and operating effort remain painful. If a team already has capable detection and policy tools but reviews exceptions in disconnected spreadsheets, the valuable addition may be the review and evidence workflow. If its real problem is an unprotected tool executor, building another reporting screen will not solve it.</p>
+</section>
+
+<section aria-labelledby="connected-pilot"><h2 id="connected-pilot">9. What a connected pilot would need</h2>
+<p>The next engineering stage is a limited, private integration with a named workflow and an accountable operator. It should have a written scope covering actions, environments, data, responsibilities, failure behaviour and acceptance criteria. Connecting a database to the current interface would not, by itself, create a trustworthy security service.</p>
+<h3>Trusted identity and resource ownership</h3>
+<p>The backend must authenticate callers and reviewers, resolve organisation membership and obtain resource ownership from trusted systems. It must check permissions on every relevant request. These recommendations follow the principles in <a href="https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html">OWASP’s authorisation guidance</a>, including least privilege and denying access when permission has not been established. Values supplied by the browser or model remain untrusted inputs until verified.</p>
+<h3>An execution path that cannot skip the decision</h3>
+<p>Service credentials should sit outside the agent’s accessible context. A restricted executor can hold the minimum permissions needed for the defined action and require the appropriate decision before use. Direct API routes, background workers, webhooks and retry paths must receive equivalent scrutiny. A gateway protects only the traffic that actually passes through it.</p>
+<p>Some actions may be queued during an outage; others may need an explicit refusal. The agreed behaviour should preserve the relevant boundary and make incomplete work visible. For streamed responses, the team must establish whether assessment happens before content reaches the user, after partial delivery or only as a logged observation. A check that runs too late cannot undo an earlier disclosure.</p>
+<h3>Transaction state that survives concurrency</h3>
+<p>A spending limit needs an authoritative ledger or reservation mechanism. Two concurrent €40 requests should not both pass against the same €20 remaining allowance. The design must account for in-flight reservations, failures, reversals and retries. Idempotency means a repeated request can be recognised so that a network retry does not create another refund.</p>
+<p>Approval grants would need protected issuance, precise action binding, expiry and single-use verification. Policies would need version management and controlled distribution. The executor should account for relevant changes between checking an action and performing it; otherwise a decision based on old state can become unsafe before execution.</p>
+<h3>Evidence and data handling that fit the customer</h3>
+<p>A connected service needs durable event records, restricted access and protection against unauthorised modification. Logs should preserve useful identifiers and decision context while minimising unnecessary sensitive content. Retention, deletion, export and incident responsibilities must be agreed with the operator. The public demo’s local JSON files do not establish any of those guarantees.</p>
+<p>For organisations evaluating governance obligations, the <a href="https://www.nist.gov/itl/ai-risk-management-framework">NIST AI Risk Management Framework</a> provides a voluntary reference for organising risk-management work. Mapping a product feature to a framework can help structure questions. It does not certify the product or establish that a customer has met its legal obligations.</p>
+<h3>A release process that tests changing behaviour</h3>
+<p>A future implementation should version its model configuration, prompts, retrieval sources, tools and policies. It should test the interactions that matter after each relevant change, including misuse, legitimate work, outages and recovery. Where customer risk warrants it, staged exposure, independent review and explicit stop conditions belong in the release plan. The objective is evidence about a defined deployment, not a permanent “safe” badge.</p>
+</section>
+
+<section aria-labelledby="operator-questions"><h2 id="operator-questions">10. Questions that can decide whether this should become a business</h2>
+<p>Public documentation helps identify technical possibilities. It cannot tell me which interruption costs a particular support team the most, which approvals managers can realistically handle or which integration a buyer would fund. Those questions remain open for operators. The pilot gives them something concrete to inspect before answering.</p>
+<ol class="ai-article__questions"><li><strong>Which action are you delaying because you do not trust it yet?</strong> Name the system, the affected resource and the person who owns the decision.</li><li><strong>What is the boundary today?</strong> Explain existing permissions, manual checks and routes that could bypass them.</li><li><strong>What would an unacceptable failure look like?</strong> Include data disclosure, wrong recipients, duplicated work and service interruption.</li><li><strong>Which decisions deserve a person’s attention?</strong> Identify the reviewer, expected volume and acceptable waiting time.</li><li><strong>What evidence would change your deployment decision?</strong> Agree on cases, denominators, severity and legitimate completion before testing.</li><li><strong>Where does the current toolset fall short?</strong> Separate missing enforcement from difficult setup, poor explanations or disconnected evidence.</li><li><strong>Who would pay, and for what outcome?</strong> Identify the budget owner and whether the need is implementation work, a recurring service or a feature of an existing platform.</li></ol>
+<p>The initial audience I would investigate is agencies and application teams adding AI to customer support, internal operations or development workflows. Those are candidate segments, not confirmed buyers. A repeatable integration and a clear buying reason would matter more than the number of pages in the demo.</p>
+<p>The questionnaire is also allowed to disprove the product idea. If operators mainly need help configuring tools they already own, that may support a valuable engineering service without supporting another standalone subscription. If each deployment requires entirely bespoke rules and ongoing manual work, the commercial model should reflect that reality.</p>
+</section>
+
+<section aria-labelledby="practical-start"><h2 id="practical-start">11. Choose a first workflow that can teach you something</h2>
+<p>A useful first connected trial has a small authority surface and a meaningful outcome. For example, an assistant might retrieve an order and prepare a refund request while a restricted service and named reviewer retain execution authority. That can test the quality of context, the clarity of approval and the reliability of the boundary before additional capabilities are introduced.</p>
+<p>I would ask the operator to supply sanitised examples of routine work, exceptions and previous near misses. Together, we would define expected decisions and build a test set that includes work the business wants to preserve. The comparison would inspect actual outcomes, reviewer effort and implementation time. The decision at the end could be to expand, repair, keep the system advisory or stop.</p>
+<p>The public pilot is intentionally broader as an explanation of the product vision. A connected deployment should earn its authority one defined workflow at a time. That approach makes commercial evaluation clearer: the customer can see which problem was addressed, what changed and what remains outside the service’s responsibility.</p>
+<p>For a related discussion of autonomous security tooling and deployment boundaries, read <a href="when-ai-security-agents-leave-the-sandbox.html">When AI Security Agents Leave the Sandbox</a>. You can also explore the wider <a href="../business-systems-lab/index.html">Business Systems Lab</a> to see how I turn operational questions into interactive software pilots.</p>
+</section>
+
+<section id="work-together" class="ai-article__cta" aria-labelledby="work-together-title"><p class="ai-article__eyebrow">Build the workflow. Make its limits visible.</p><h2 id="work-together-title">12. Explore Aegis Lab or bring me the system you want to build</h2>
+<p>I build software systems that connect the work behind a business: applications, APIs, integrations, internal tools and the interfaces people use to make decisions. If your team is adding AI to an existing process, I can help map its authority, design the integration and build the controls and operating experience around it.</p>
+<ul><li><strong>Workflow and architecture discovery:</strong> define actions, trusted inputs, ownership, review points and measurable acceptance criteria.</li><li><strong>Product and integration engineering:</strong> build application interfaces, APIs, restricted tool paths, approval queues and business-system connections.</li><li><strong>Testing and operating evidence:</strong> develop representative scenarios, connect appropriate evaluation or observability tools and make decisions understandable to operators.</li></ul>
+<p>The first step does not have to be a new security platform. It can be an integration with the tools you already use, a review workflow that removes confusion or a product pilot that helps your team decide what to fund.</p>
+<p><strong>Want to evaluate the Aegis Lab idea?</strong> Explore the demo, then book a free guided Lab session around a sanitised workflow. We can walk through its boundaries, record unanswered questions and define what a private connected test would need to demonstrate. The guided discussion uses synthetic or sanitised examples; live access, production deployment and custom implementation require a separately agreed scope.</p>
+<div class="ai-article__actions"><a class="ai-article__button" href="https://j-massoda.github.io/aegis-lab/">Explore the interactive pilot</a><a class="ai-article__button ai-article__button--secondary" href="https://calendly.com/emilienmassoda/30-minutes-with-massoda">Book a project or pilot call</a></div>
+<p>You can <a href="../work-with-me.html">see how to work with me</a>, read the <a href="../business-systems-lab/aegis-lab.html">Aegis Lab case study</a> or email <a href="mailto:hello@massoda.me?subject=AI%20workflow%20and%20Aegis%20Lab%20enquiry">hello@massoda.me</a>. Bring one action your team wants to automate, the systems it touches and the boundary you need to trust. That gives us a concrete place to begin.</p>
+</section>
+<p class="ai-article__source-note">Research and product status checked on 1 December 2026. Primary documentation is linked beside the relevant discussion. Vendor capabilities can change. The architecture and evaluation proposals are my engineering recommendations; they are not independent assurance of the public pilot or guarantees about a future deployment.</p>
+
+      </div>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="/" class="footer__brand">Massoda</a>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="/#home">Home</a>
+          <a href="/#about">About</a>
+          <a href="/#projects">Projects</a>
+          <a href="/blog/index.html">Blog</a>
+          <a href="/#contact">Contact</a>
+          <a href="/creative-portfolio/index.html">Creative Portfolio</a>
+        </nav>
+        <div class="footer__social">
+          <a href="https://www.linkedin.com/in/jean-emilien-l-59b7061a9" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://github.com/J-Massoda" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+        </div>
+        <p class="footer__copy">&copy; 2025 Massoda</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
