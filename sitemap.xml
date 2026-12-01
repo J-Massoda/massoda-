@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://massoda.me/</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://massoda.me/blog/africa-electric-vehicle-shift-infrastructure.html</loc>
@@ -152,6 +153,10 @@
     <loc>https://massoda.me/blog/your-next-customer-may-never-start-on-your-website.html</loc>
   </url>
   <url>
+    <loc>https://massoda.me/business-systems-lab/aegis-lab.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
     <loc>https://massoda.me/business-systems-lab/changemap.html</loc>
   </url>
   <url>
@@ -165,6 +170,7 @@
   </url>
   <url>
     <loc>https://massoda.me/business-systems-lab/index.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://massoda.me/business-systems-lab/invoice-follow-up.html</loc>
@@ -259,6 +265,7 @@
   </url>
   <url>
     <loc>https://massoda.me/portfolio/index.html</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://massoda.me/portfolio/intakedesk.html</loc>

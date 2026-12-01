@@ -2,7 +2,7 @@
 
 > Jean Emilien Massoda is a software engineer and product builder working across TypeScript, JavaScript, Go, Python, PHP and SQL. Available for remote full-time roles, contract engineering and early-stage product teams.
 
-The engineering portfolio includes backend services, WordPress and WooCommerce plugins, operations consoles, APIs, integrations and frontend systems. The Business Systems Lab presents eight product experiments and free guided pilots. Each case study distinguishes a browser demo from a locally run service or plugin. A separate creative practice covers illustration, logo animation and motion design.
+The engineering portfolio includes backend services, WordPress and WooCommerce plugins, operations consoles, APIs, integrations and frontend systems. The Business Systems Lab presents nine product experiments and free guided pilots. Each case study distinguishes a browser demo from a locally run service or plugin. A separate creative practice covers illustration, logo animation and motion design.
 
 ## Work with me
 
@@ -56,6 +56,8 @@ The engineering portfolio includes backend services, WordPress and WooCommerce p
 
 ## Business Systems Lab working demos
 
+- [Aegis Lab](https://massoda.me/business-systems-lab/aegis-lab.html): AI security product pilot linking action policies, exact-action approvals, incident review, bounded configuration repair and evidence. Uses synthetic browser-local fixtures; no live AI or external enforcement. [Demo](https://j-massoda.github.io/aegis-lab/) · [Source](https://github.com/J-Massoda/aegis-lab).
+
 - [ChangeMap](https://massoda.me/business-systems-lab/changemap.html): Map an approved decision across affected channels, assign owners and record version-specific verification. [Demo](https://j-massoda.github.io/changemap/) · [Source](https://github.com/J-Massoda/changemap).
 - [SourceCheck](https://massoda.me/business-systems-lab/sourcecheck.html): Compare two CSV snapshots and review discrepancies without modifying source records. [Demo](https://j-massoda.github.io/sourcecheck/) · [Source](https://github.com/J-Massoda/sourcecheck).
 - [WorkflowFit](https://massoda.me/business-systems-lab/workflowfit.html): Compare fictional baseline and pilot case timelines and define a fair process test. [Demo](https://j-massoda.github.io/workflowfit/) · [Source](https://github.com/J-Massoda/workflowfit).
@@ -70,3 +72,4 @@ The engineering portfolio includes backend services, WordPress and WooCommerce p
 - [Right to Repair and Repairability: A Practical Technology Guide](https://massoda.me/blog/right-to-repair-repairability-guide.html): Understand EU right-to-repair scope, smartphone support requirements, repair quotes, parts, software dependencies, and practical maintenance decisions.
 - [Computational Photography: How Your Phone Builds an Image](https://massoda.me/blog/computational-photography-phone-camera.html): Explore computational photography, HDR, burst capture, noise reduction, RAW and ProRAW, with a transparent mathematical graph and a practical photo workflow.
 - [Why Google Maps ETA Changes: Traffic, Routes and Arrival Times](https://massoda.me/blog/why-google-maps-eta-changes.html): Learn why estimated arrival times change, how Google describes traffic prediction, and how to design clearer delivery and booking estimates with honest data.
+
